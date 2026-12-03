@@ -1,6 +1,6 @@
 {
   "id": "2026-12-10__lauren-gargulio__0",
-  "status": "scaffolded",
+  "status": "scheduled",
   "page_id": "1127031013825481",
   "page_name": "Lauren Gargulio",
   "topic": "storm",
@@ -8,13 +8,15 @@
   "tier": "MID",
   "scheduled_date": "2026-12-10",
   "scheduled_time": "10:35",
-  "message": "",
+  "message": "When the power went out during that unexpected winter storm, I could have panicked. Instead, I grabbed the last of the candles and gathered the grandkids for an impromptu ‘camp out’ in the living room. We made shadow puppets and told stories by candlelight, and I even let them eat popcorn for dinner. Turns out, a little bit of unexpected chaos can turn into a cozy adventure. Have you ever found a silver lining during a storm?",
   "image_path": "",
   "image_source": "none",
   "source_url": "",
   "link": "",
-  "post_id": "",
+  "post_id": "1127031013825481_122125442433335222",
   "error_reason": "",
-  "body_hash": "",
-  "image_key": ""
+  "body_hash": "5a861ae4abcfb1770b0d9f9e110e9ffcfad8f7f39f2bde98a3920023b5f70cb4",
+  "image_key": "gen",
+  "post_type": "story",
+  "scene": ""
 }
