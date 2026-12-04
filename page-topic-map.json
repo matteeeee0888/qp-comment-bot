@@ -30,7 +30,7 @@
     "page_id": "1127031013825481",
     "page_name": "Lauren Gargulio",
     "topic": "both",
-    "active_ads": 0,
+    "active_ads": 395,
     "tier": "MID",
     "eligible": true,
     "source": "default"
@@ -48,7 +48,7 @@
     "page_id": "1112110298653755",
     "page_name": "Sofia Rossi",
     "topic": "both",
-    "active_ads": 0,
+    "active_ads": 46,
     "tier": "MID",
     "eligible": true,
     "source": "default"
@@ -57,8 +57,8 @@
     "page_id": "1124746537378992",
     "page_name": "Steven Sampson",
     "topic": "both",
-    "active_ads": 0,
-    "tier": "DORMANT",
+    "active_ads": 15,
+    "tier": "MID",
     "eligible": true,
     "source": "default"
   },
@@ -84,8 +84,8 @@
     "page_id": "1055885867606549",
     "page_name": "Stacy Peters",
     "topic": "both",
-    "active_ads": 0,
-    "tier": "DORMANT",
+    "active_ads": 97,
+    "tier": "HIGH",
     "eligible": true,
     "source": "default"
   },
@@ -111,8 +111,8 @@
     "page_id": "936909452848936",
     "page_name": "Linda Lawson",
     "topic": "both",
-    "active_ads": 0,
-    "tier": "DORMANT",
+    "active_ads": 12,
+    "tier": "MID",
     "eligible": true,
     "source": "default"
   },
@@ -120,7 +120,7 @@
     "page_id": "1050667511458583",
     "page_name": "TerraShell by QuietProtector",
     "topic": "both",
-    "active_ads": 3610,
+    "active_ads": 4817,
     "tier": "HIGH",
     "eligible": true,
     "source": "default"
@@ -129,8 +129,8 @@
     "page_id": "1003918682810439",
     "page_name": "Karen Keller",
     "topic": "both",
-    "active_ads": 49,
-    "tier": "MID",
+    "active_ads": 127,
+    "tier": "HIGH",
     "eligible": true,
     "source": "default"
   },
@@ -147,8 +147,8 @@
     "page_id": "1059660273889438",
     "page_name": "The Family Readiness Project",
     "topic": "both",
-    "active_ads": 3,
-    "tier": "LOW",
+    "active_ads": 25,
+    "tier": "MID",
     "eligible": true,
     "source": "default"
   },
@@ -165,7 +165,7 @@
     "page_id": "947987688392246",
     "page_name": "QuietProtector",
     "topic": "both",
-    "active_ads": 3696,
+    "active_ads": 4065,
     "tier": "HIGH",
     "eligible": true,
     "source": "default"
@@ -183,8 +183,8 @@
     "page_id": "719343644592338",
     "page_name": "Susan Mitchell",
     "topic": "both",
-    "active_ads": 35,
-    "tier": "MID",
+    "active_ads": 323,
+    "tier": "HIGH",
     "eligible": true,
     "source": "default"
   }
