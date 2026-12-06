@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-13__quietprotector__0",
+  "status": "scheduled",
+  "page_id": "947987688392246",
+  "page_name": "QuietProtector",
+  "topic": "blackout",
+  "format": "fact",
+  "tier": "HIGH",
+  "scheduled_date": "2026-12-13",
+  "scheduled_time": "17:02",
+  "message": "We've all been there—your phone's battery is creeping toward zero just when you need it most, or the Wi-Fi goes out during a big family gathering. 😅 That's why having a plan for power outages is so important! \n\nI've found this great resource that covers everything from keeping food safe to staying comfortable during a blackout. It’s always good to be prepared, even for those unexpected moments. \n\nWhat’s your go-to tip for handling a power outage?",
+  "image_path": "",
+  "image_source": "none",
+  "source_url": "",
+  "link": "https://www.ready.gov/power-outages",
+  "post_id": "947987688392246_122154062595153590",
+  "error_reason": "",
+  "body_hash": "f2229f0d5a15c78746c14e3dd48fffae6de35d83817a5decffc033137ccd840f",
+  "image_key": "gen",
+  "post_type": "link",
+  "scene": ""
+}
