@@ -30,7 +30,7 @@
     "page_id": "1127031013825481",
     "page_name": "Lauren Gargulio",
     "topic": "both",
-    "active_ads": 0,
+    "active_ads": 10,
     "tier": "MID",
     "eligible": true,
     "source": "default"
@@ -120,7 +120,7 @@
     "page_id": "1050667511458583",
     "page_name": "TerraShell by QuietProtector",
     "topic": "both",
-    "active_ads": 5821,
+    "active_ads": 5818,
     "tier": "HIGH",
     "eligible": true,
     "source": "default"
@@ -165,7 +165,7 @@
     "page_id": "947987688392246",
     "page_name": "QuietProtector",
     "topic": "both",
-    "active_ads": 2074,
+    "active_ads": 2166,
     "tier": "HIGH",
     "eligible": true,
     "source": "default"
@@ -183,8 +183,8 @@
     "page_id": "719343644592338",
     "page_name": "Susan Mitchell",
     "topic": "both",
-    "active_ads": 3,
-    "tier": "LOW",
+    "active_ads": 10,
+    "tier": "MID",
     "eligible": true,
     "source": "default"
   }
