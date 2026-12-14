@@ -102,7 +102,7 @@
     "page_id": "1050667511458583",
     "page_name": "TerraShell by QuietProtector",
     "topic": "both",
-    "active_ads": 551,
+    "active_ads": 197,
     "tier": "HIGH",
     "eligible": true,
     "source": "default"
@@ -147,8 +147,8 @@
     "page_id": "947987688392246",
     "page_name": "QuietProtector",
     "topic": "both",
-    "active_ads": 0,
-    "tier": "DORMANT",
+    "active_ads": 197,
+    "tier": "HIGH",
     "eligible": true,
     "source": "default"
   },
