@@ -3986,7 +3986,26 @@
     "c5af7b7f3f551af85dad272800bbff4249e5eea5fc34da45edb41bcdb7912959",
     "981af212cde8d98cd1c24a78f4f0af1dc2a6445a71ec263e643700b7997bea38",
     "eefe77820c4e840c250bd3f36d7a721bf7c75addbd0eb330c76ff919eb8b1c1e",
-    "e4088d73984b84be47d45b3b20851dd94086de80eba60086d7b378f14190e794"
+    "e4088d73984b84be47d45b3b20851dd94086de80eba60086d7b378f14190e794",
+    "bd61d07e2ff0fa69f554c01328309c647daf5508fabdbb61bffc77da9e0728d1",
+    "072f2c1486a245883770fdb5bf46cff55fed976f93d87f44e4f06ed26c38df46",
+    "b926c93e8b66263bdc226edf3ce787fdf13170b4d08adbcd117aef5891c342fb",
+    "5598696e1a165cd698eb28831e72104d2a908b4eb980edc89c3d821c2b22cbdf",
+    "2417fb474e6b3e712825f5800c46a5072b73712d83c11a98a143a76e33feffbd",
+    "838f6346a545f2c411c3b9f1eeea3f0c16f8eed7a2c28d0e2c84b806f61a2718",
+    "8034fed71041f6d50f01eca36357cdd60ca9b8605a1ddb028e8af1060bc2b41f",
+    "309005b2538263e51d3013f0a67f0cb134c383a52ee7d936aa7c03ad4ff65959",
+    "08d39109c1cdc80d5f686737dc11f4d8e277734602b292e8ad5be56014c95f3f",
+    "9b178474598eb0f1e464b305e39f27a9f6ad990d27dd676b71770d1049a69fe2",
+    "87c4d3574d3cbe4e0c3143a4f27a957f4031d316a6c236b4c61b253849d921cb",
+    "be995e6b7e116f14a9efc928e457e9a3fc2846628d6e5c61fb96fe763289a638",
+    "959bb321c9c969e43d5f9ffb861cb20e5a28886ea24571ecd652e7af35cb8846",
+    "0c3c9affe420e8b591d3002c134b5724cdb4a797d8243dc3a5376623cb01ee4f",
+    "e61fedd1ad1452dfe3abdf2a49d63a7d433cdd623dd938a9ce2ea7680de2ce47",
+    "7c0235e7c11186a85191d06b788644936a1fe302acb12cf3673da0a784a96a28",
+    "170bab995af7247fdce90ea52155298e7b4ae88b4e964c56227f14044f7b7b14",
+    "761861a689458f86790017696078dfaf4b1b6024310da39196a41526cdb1c239",
+    "beef0bdeb175b597198faabfccc6a1066c7148abbe55d46aeba8ac6b4ac462a8"
   ],
   "imageKeys": [],
   "recentTopicsByPage": {
@@ -4580,14 +4599,6 @@
     ]
   },
   "linkDayKeys": [
-    "2026-12-10|https://www.ready.gov/power-outages",
-    "2026-12-10|https://www.ready.gov/home-fires",
-    "2026-12-10|https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire.html",
-    "2026-12-10|https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
-    "2026-12-10|https://www.ready.gov/car",
-    "2026-12-10|https://www.ready.gov/thunderstorms-lightning",
-    "2026-12-10|https://www.ready.gov/kit",
-    "2026-12-10|https://www.weather.gov/safety/flood",
     "2026-12-11|https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
     "2026-12-11|https://www.ready.gov/floods",
     "2026-12-11|https://www.nfpa.org/education-and-research/home-fire-safety",
@@ -4740,7 +4751,19 @@
     "2026-12-24|https://www.ready.gov/hurricanes",
     "2026-12-24|https://www.ready.gov/power-outages",
     "2026-12-24|https://www.ready.gov/kids",
-    "2026-12-24|https://www.ready.gov/heat"
+    "2026-12-24|https://www.ready.gov/heat",
+    "2026-12-25|https://www.ready.gov/power-outages",
+    "2026-12-25|https://www.weather.gov/safety/flood",
+    "2026-12-25|https://www.ready.gov/home-fires",
+    "2026-12-25|https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire.html",
+    "2026-12-25|https://www.ready.gov/hurricanes",
+    "2026-12-25|https://www.ready.gov/winter-weather",
+    "2026-12-25|https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html",
+    "2026-12-25|https://www.ready.gov/plan",
+    "2026-12-25|https://www.ready.gov/thunderstorms-lightning",
+    "2026-12-25|https://www.ready.gov/kids",
+    "2026-12-25|https://www.usfa.fema.gov/prevention/home-fires/",
+    "2026-12-25|https://www.ready.gov/financial-preparedness"
   ],
   "sceneUses": []
 }
